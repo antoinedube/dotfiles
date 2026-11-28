@@ -13,6 +13,7 @@
   "modules-center": [],
   "modules-right": [
     "mpd",
+    "idle_inhibitor",
     "pulseaudio",
     "network",
     "cpu",
@@ -38,6 +39,13 @@
     },
     "tooltip-format": "MPD (connected)",
     "tooltip-format-disconnected": "MPD (disconnected)"
+  },
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "",
+      "deactivated": ""
+    }
   },
   "tray": {
     "spacing": 10

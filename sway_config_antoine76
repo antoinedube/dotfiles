@@ -23,7 +23,7 @@ bindsym XF86AudioMicMute exec --no-startup-id pactl set-source-mute @DEFAULT_SOU
 bindsym XF86AudioPlay exec --no-startup-id mpc toggle && $refresh_i3status
 
 # Set background color
-exec swaymsg "output * bg #3d3d3d solid_color"
+exec swaymsg "output * bg #441d00 solid_color"
 
 # Use Mouse+$mod to drag floating windows to their wanted position
 floating_modifier $mod
